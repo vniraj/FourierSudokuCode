@@ -1,0 +1,72 @@
+# Unity generated
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+*.csproj
+*.sln
+*_BurstDebugInformation_DoNotShip/
+
+# Builds
+/[Bb]uild/
+/[Bb]uilds/
+/build_1/
+*.apk
+*.aab
+
+# Signing keys
+*.keystore
+*.jks
+
+# Android, ads and Play Games plugins (the game does not use them)
+/Assets/ExternalDependencyManager*
+/Assets/GeneratedLocalRepo*
+/Assets/GoogleMobileAds*
+/Assets/GooglePlayGames*
+/Assets/GPGSIds.cs*
+/Assets/Plugins*
+/ProjectSettings/AndroidResolverDependencies.xml
+/ProjectSettings/BurstAotSettings_Android.json
+/ProjectSettings/GooglePlayGameSettings.txt
+/ProjectSettings/GvhProjectSettings.xml
+
+# Assets no scene uses, and Aseprite sources (the game uses the PNGs)
+*.aseprite
+*.aseprite.meta
+/Assets/ParentScript.cs*
+/Assets/Play Button.prefab*
+/Assets/PuzzleScreenScaler.cs*
+/Assets/Scenes.meta
+/Assets/Secondary Menu.prefab*
+/Assets/ThemeObject.prefab*
+/Assets/ThemesScript.cs*
+/Assets/button.png*
+/Assets/donuts.png*
+/Assets/info.png*
+/Assets/playgames_button.png*
+/Assets/puzzles_4.json*
+/Assets/symbola/
+/Assets/symbola.meta
+/Assets/symbola.zip*
+/Assets/TextMesh Pro/Documentation*
+
+# Old generator work, replaced by puzzle_generator/
+/*.pkl
+/*.ipynb
+/puzzle_editor.py
+/puzzle_solver.py
+/rough.py
+/puzzles_6.json
+/background_0.png
+
+# Generated puzzles are copied into Assets/ when wanted
+/puzzle_generator/puzzles_*.json
+
+# Python, OS and editors
+__pycache__/
+.DS_Store
+.vscode/
+.idea/
+.vs/

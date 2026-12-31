@@ -1,0 +1,15 @@
+# Fourier Sudoku
+
+A puzzle game made with Unity. Fill the grid with two colours so that every row
+and column repeats with the period shown beside it. Grids are 4x4, 6x6 or 8x8,
+in three difficulties, with a daily puzzle and a tutorial.
+
+## Running the game
+
+Open this folder in Unity **2022.3.32f1** and play `Assets/Main Menu Scene.unity`.
+
+## Layout
+
+- `Assets/`: scenes, scripts, art and puzzle files
+- `Packages/`, `ProjectSettings/`: Unity configuration
+- `puzzle_generator/`: Python script that creates the puzzle files
