@@ -6,10 +6,11 @@ in three difficulties, with a daily puzzle and a tutorial. All artwork is hand-d
 
 ## Running the game
 
-Open this folder in Unity **2022.3.32f1** and play `Assets/Main Menu Scene.unity`.
+Open this folder in Unity **2022.3.32f1** and play `Assets/Scenes/Main Menu Scene.unity`.
 
 ## Layout
 
-- `Assets/`: scenes, scripts, art and puzzle files
+- `Assets/`: `Scenes`, `Scripts`, `Prefabs`, `Sprites`, `Fonts` and `Puzzles`, plus TextMesh Pro
+- `ArtSource/`: Aseprite sources for the sprites
 - `Packages/`, `ProjectSettings/`: Unity configuration
 - `puzzle_generator/`: Python script that creates the puzzle files

@@ -8,7 +8,7 @@ python generate_puzzles.py --size 6 --difficulty medium --count 100 --jobs 4
 ```
 
 This writes `puzzles_medium_6.json`. To use it, replace the file of the same
-name in `../Assets/`. Run with `--help` for all options.
+name in `../Assets/Puzzles/`. Run with `--help` for all options.
 
 ## How it works
 
@@ -29,7 +29,7 @@ or a lower `--depth` for medium.
 (0 or 1). `horizones` and `vertzones` are the row and column periods. The game
 draws the grid transposed, so rows here appear as columns on screen.
 
-## The puzzles in `Assets/`
+## The puzzles in `Assets/Puzzles/`
 
 These came from an earlier notebook, so rerunning this script will not recreate
 them exactly. The 8x8 medium and hard sets were made with a look-ahead of 0,

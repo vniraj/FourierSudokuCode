@@ -5,7 +5,7 @@ from pathlib import Path
 
 import generate_puzzles as gp
 
-ASSETS = Path(__file__).resolve().parent.parent / "Assets"
+PUZZLES = Path(__file__).resolve().parent.parent / "Assets" / "Puzzles"
 
 
 def solutions(puzzle):
@@ -37,7 +37,7 @@ class GeneratorTest(unittest.TestCase):
     def test_shipped_puzzles_have_one_solution(self):
         for size in gp.SIZES:
             for difficulty in gp.DIFFICULTIES:
-                path = ASSETS / f"puzzles_{difficulty}_{size}.json"
+                path = PUZZLES / f"puzzles_{difficulty}_{size}.json"
                 with self.subTest(file=path.name):
                     for puzzle in json.loads(path.read_text())["puzzles"][:20]:
                         self.assertEqual(solutions(puzzle), 1)
